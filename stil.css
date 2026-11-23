@@ -35,3 +35,7 @@ p, li { margin: 6px 0; }
 a { color: var(--akzent); }
 .leitsatz { font-size: 19px; font-weight: 600; }
 footer { color: var(--gedaempft); font-size: 14px; text-align: center; margin-top: 28px; }
+.knopf {
+  display: inline-block; padding: 14px 22px; border-radius: 14px;
+  background: var(--akzent); color: #15171A; font-weight: 700; text-decoration: none;
+}
